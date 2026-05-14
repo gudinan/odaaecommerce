@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/lampp/bin/mysql -u root -S /opt/lampp/var/mysql/mysql.sock odaacommerce -e \"SELECT id, image, image_mobile FROM slider;\")"
+    ]
+  }
+}
